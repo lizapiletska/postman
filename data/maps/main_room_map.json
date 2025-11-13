@@ -1,0 +1,50 @@
+[
+    {
+        "angle": 0.0,
+        "distance_mm": 338
+    },
+    {
+        "angle": 330.0,
+        "distance_mm": 429
+    },
+    {
+        "angle": 300.0,
+        "distance_mm": 414
+    },
+    {
+        "angle": 270.0,
+        "distance_mm": 395
+    },
+    {
+        "angle": 240.0,
+        "distance_mm": 204
+    },
+    {
+        "angle": 210.0,
+        "distance_mm": 1500
+    },
+    {
+        "angle": 180.0,
+        "distance_mm": 401
+    },
+    {
+        "angle": 150.0,
+        "distance_mm": 1500
+    },
+    {
+        "angle": 120.0,
+        "distance_mm": 1500
+    },
+    {
+        "angle": 90.0,
+        "distance_mm": 1500
+    },
+    {
+        "angle": 60.0,
+        "distance_mm": 527
+    },
+    {
+        "angle": 30.0,
+        "distance_mm": 260
+    }
+]
